@@ -14,6 +14,7 @@ import WhatsAppButton from '@/components/ui/WhatsAppButton';
 import ThemeToggle from '@/components/ui/ThemeToggle';
 import ButtonWithAnimatedArrow from '@/components/ui/ButtonWithAnimatedArrow';
 import CaseVisualIdentity from '@/components/case/CaseVisualIdentity';
+import CaseSectionNav, { type CaseSectionNavItem } from '@/components/case/CaseSectionNav';
 import { getCaseBySlug, getRelatedCases } from '@/data/cases';
 import { useDocumentMeta } from '@/lib/useDocumentMeta';
 import { useI18n } from '@/lib/i18n';
@@ -334,6 +335,21 @@ const CasePage = ({ slug }: Props) => {
     [t('case.challenge'), study.challenge],
     [t('case.approach'), study.approach],
   ];
+  const hasProduct = Boolean(
+    show?.grid?.length ||
+      show?.pages?.length ||
+      show?.full ||
+      study.websiteNote ||
+      firstMockup ||
+      remainingMockups.length,
+  );
+  const navItems: CaseSectionNavItem[] = [
+    { id: 'sobre', label: t('case.nav.overview') },
+    ...(study.learnings?.length ? [{ id: 'aprendizados', label: t('case.learnings') }] : []),
+    ...(study.visualIdentity ? [{ id: 'identidade', label: t('case.nav.identity') }] : []),
+    ...(hasProduct ? [{ id: 'produto', label: t('case.nav.product') }] : []),
+    ...(study.testimonial ? [{ id: 'depoimento', label: t('case.nav.testimonial') }] : []),
+  ];
   const enteringFromGallery =
     document.documentElement.dataset.galleryCaseTransition === study.slug;
 
@@ -419,6 +435,8 @@ const CasePage = ({ slug }: Props) => {
 
         <GalleryMenu open={menuOpen} onClose={closeMenu} />
 
+        <CaseSectionNav items={navItems} />
+
         {/* -------------------------------------------------------- Hero */}
         <section id="conteudo" tabIndex={-1} className="pt-20 outline-none">
           <div className={PAGE_X}>
@@ -488,7 +506,11 @@ const CasePage = ({ slug }: Props) => {
         </section>
 
         {/* ------------------------------- Introdução / Desafio / Abordagem */}
-        <section ref={narrativeSectionRef} className={`${PAGE_X} py-20 md:py-28`}>
+        <section
+          id="sobre"
+          ref={narrativeSectionRef}
+          className={`${PAGE_X} scroll-mt-28 py-20 md:py-28`}
+        >
           <StaggerGroup
             className={`${PAGE_SHELL} grid gap-x-8 gap-y-12 md:grid-cols-3`}
           >
@@ -503,7 +525,7 @@ const CasePage = ({ slug }: Props) => {
 
         {/* ------------------------------------------------- Aprendizados */}
         {study.learnings?.length ? (
-          <section className={`${PAGE_X} pb-20 md:pb-28`}>
+          <section id="aprendizados" className={`${PAGE_X} scroll-mt-28 pb-20 md:pb-28`}>
             <StaggerGroup className={PAGE_SHELL}>
               <motion.h2 variants={item} className={SECTION_TITLE}>
                 {t('case.learnings')}
@@ -527,7 +549,7 @@ const CasePage = ({ slug }: Props) => {
         {hasExtendedContent ? (
           <>
             {study.visualIdentity ? (
-              <section className={PAGE_X}>
+              <section id="identidade" className={`${PAGE_X} scroll-mt-28`}>
                 <div className={PAGE_SHELL}>
                   <CaseVisualIdentity identity={study.visualIdentity} />
                 </div>
@@ -536,96 +558,98 @@ const CasePage = ({ slug }: Props) => {
 
             {study.captionOne ? <Caption>{study.captionOne}</Caption> : null}
 
-            {show?.grid?.length ? (
-              <section className={`${PAGE_X} pt-16 md:pt-20`}>
-                <StaggerGroup className={`${PAGE_SHELL} grid grid-cols-1 gap-4 sm:grid-cols-2`}>
-                  {show.grid.map((src, i) => (
-                    <motion.img
-                      key={src}
-                      variants={item}
-                      src={src}
-                      alt={`Tela ${i + 1} do projeto`}
+            <div id="produto" className="scroll-mt-28">
+              {show?.grid?.length ? (
+                <section className={`${PAGE_X} pt-16 md:pt-20`}>
+                  <StaggerGroup className={`${PAGE_SHELL} grid grid-cols-1 gap-4 sm:grid-cols-2`}>
+                    {show.grid.map((src, i) => (
+                      <motion.img
+                        key={src}
+                        variants={item}
+                        src={src}
+                        alt={`Tela ${i + 1} do projeto`}
+                        loading="lazy"
+                        className="aspect-[16/10] w-full rounded-2xl object-cover"
+                      />
+                    ))}
+                  </StaggerGroup>
+                </section>
+              ) : null}
+
+              {show?.pages?.length ? (
+                <section className={`${PAGE_X} pt-16 md:pt-20`}>
+                  <StaggerGroup
+                    className={`${PAGE_SHELL} grid grid-cols-2 gap-4 md:grid-cols-4`}
+                  >
+                    {show.pages.map((src, i) => (
+                      <motion.img
+                        key={src}
+                        variants={item}
+                        src={src}
+                        alt={`Página ${i + 1} de ${study.title}`}
+                        loading="lazy"
+                        className="w-full rounded-xl object-contain ring-1 ring-ink/10"
+                      />
+                    ))}
+                  </StaggerGroup>
+                </section>
+              ) : null}
+
+              {show?.full ? (
+                <section className={`${PAGE_X} pt-16 md:pt-20`}>
+                  <Reveal className={PAGE_SHELL}>
+                    <img
+                      src={show.full}
+                      alt={`Visão ampla do projeto ${study.title}`}
                       loading="lazy"
-                      className="aspect-[16/10] w-full rounded-2xl object-cover"
+                      className="aspect-[16/9] w-full rounded-2xl object-cover"
                     />
-                  ))}
-                </StaggerGroup>
-              </section>
-            ) : null}
+                  </Reveal>
+                </section>
+              ) : null}
 
-            {show?.pages?.length ? (
-              <section className={`${PAGE_X} pt-16 md:pt-20`}>
-                <StaggerGroup
-                  className={`${PAGE_SHELL} grid grid-cols-2 gap-4 md:grid-cols-4`}
-                >
-                  {show.pages.map((src, i) => (
-                    <motion.img
-                      key={src}
-                      variants={item}
-                      src={src}
-                      alt={`Página ${i + 1} de ${study.title}`}
-                      loading="lazy"
-                      className="w-full rounded-xl object-contain ring-1 ring-ink/10"
+              {study.websiteNote ? (
+                <section className={`${PAGE_X} py-16 md:py-20`}>
+                  <Reveal className={PAGE_SHELL}>
+                    <p className={LABEL}>{t('case.website')}</p>
+                    <p className="mt-8 max-w-[1024px] text-[clamp(1.25rem,2.5vw,1.5rem)] font-medium leading-[1.3] text-ink">
+                      {study.websiteNote}
+                    </p>
+                  </Reveal>
+                </section>
+              ) : null}
+
+              {firstMockup ? (
+                <section className={PAGE_X}>
+                  <Reveal className={`${PAGE_SHELL} space-y-6`}>
+                    <h3 className={SECTION_TITLE}>{firstMockup.title}</h3>
+                    <BrowserMockup
+                      url={host}
+                      image={firstMockup.src}
+                      alt={`${firstMockup.title} — ${study.title}`}
                     />
-                  ))}
-                </StaggerGroup>
-              </section>
-            ) : null}
+                  </Reveal>
+                </section>
+              ) : null}
 
-            {show?.full ? (
-              <section className={`${PAGE_X} pt-16 md:pt-20`}>
-                <Reveal className={PAGE_SHELL}>
-                  <img
-                    src={show.full}
-                    alt={`Visão ampla do projeto ${study.title}`}
-                    loading="lazy"
-                    className="aspect-[16/9] w-full rounded-2xl object-cover"
-                  />
-                </Reveal>
-              </section>
-            ) : null}
+              {study.captionTwo ? <Caption>{study.captionTwo}</Caption> : null}
 
-            {study.websiteNote ? (
-              <section className={`${PAGE_X} py-16 md:py-20`}>
-                <Reveal className={PAGE_SHELL}>
-                  <p className={LABEL}>{t('case.website')}</p>
-                  <p className="mt-8 max-w-[1024px] text-[clamp(1.25rem,2.5vw,1.5rem)] font-medium leading-[1.3] text-ink">
-                    {study.websiteNote}
-                  </p>
-                </Reveal>
-              </section>
-            ) : null}
-
-            {firstMockup ? (
-              <section className={PAGE_X}>
-                <Reveal className={`${PAGE_SHELL} space-y-6`}>
-                  <h3 className={SECTION_TITLE}>{firstMockup.title}</h3>
-                  <BrowserMockup
-                    url={host}
-                    image={firstMockup.src}
-                    alt={`${firstMockup.title} — ${study.title}`}
-                  />
-                </Reveal>
-              </section>
-            ) : null}
-
-            {study.captionTwo ? <Caption>{study.captionTwo}</Caption> : null}
-
-            {remainingMockups.map((mockup) => (
-              <section key={`${mockup.src}-${mockup.title}`} className={PAGE_X}>
-                <Reveal className={`${PAGE_SHELL} space-y-6`}>
-                  <h3 className={SECTION_TITLE}>{mockup.title}</h3>
-                  <BrowserMockup
-                    url={host}
-                    image={mockup.src}
-                    alt={`${mockup.title} — ${study.title}`}
-                  />
-                </Reveal>
-              </section>
-            ))}
+              {remainingMockups.map((mockup) => (
+                <section key={`${mockup.src}-${mockup.title}`} className={PAGE_X}>
+                  <Reveal className={`${PAGE_SHELL} space-y-6`}>
+                    <h3 className={SECTION_TITLE}>{mockup.title}</h3>
+                    <BrowserMockup
+                      url={host}
+                      image={mockup.src}
+                      alt={`${mockup.title} — ${study.title}`}
+                    />
+                  </Reveal>
+                </section>
+              ))}
+            </div>
 
             {study.testimonial ? (
-              <section className={`${PAGE_X} py-16 md:py-24`}>
+              <section id="depoimento" className={`${PAGE_X} scroll-mt-28 py-16 md:py-24`}>
                 <Reveal className={PAGE_SHELL}>
                   <figure className="mx-auto flex flex-col items-center rounded-[24px] bg-cream-soft px-6 py-16 text-center sm:px-10 md:py-24">
                     {study.testimonial.logo ? (

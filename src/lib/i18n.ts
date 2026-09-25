@@ -91,6 +91,11 @@ export const dictionary = {
   'case.ctaAction': { pt: 'Entrar em contato', en: 'Get in touch' },
   'case.more': { pt: 'Quer ver mais?', en: 'Want to see more?' },
   'case.floating': { pt: 'Vamos trabalhar juntos', en: "Let's work together" },
+  'case.nav.aria': { pt: 'Seções do case', en: 'Case sections' },
+  'case.nav.overview': { pt: 'Visão geral', en: 'Overview' },
+  'case.nav.identity': { pt: 'Identidade', en: 'Identity' },
+  'case.nav.product': { pt: 'Produto', en: 'Product' },
+  'case.nav.testimonial': { pt: 'Depoimento', en: 'Testimonial' },
 
   /* ----------------------------------------------------------- contato */
   'contact.eyebrow': { pt: 'Contato', en: 'Contact' },
