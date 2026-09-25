@@ -15,6 +15,7 @@ import ThemeToggle from '@/components/ui/ThemeToggle';
 import ButtonWithAnimatedArrow from '@/components/ui/ButtonWithAnimatedArrow';
 import CaseVisualIdentity from '@/components/case/CaseVisualIdentity';
 import CaseSectionNav, { type CaseSectionNavItem } from '@/components/case/CaseSectionNav';
+import CaseAskBar from '@/components/case/CaseAskBar';
 import { getCaseBySlug, getRelatedCases } from '@/data/cases';
 import { useDocumentMeta } from '@/lib/useDocumentMeta';
 import { useI18n } from '@/lib/i18n';
@@ -436,6 +437,7 @@ const CasePage = ({ slug }: Props) => {
         <GalleryMenu open={menuOpen} onClose={closeMenu} />
 
         <CaseSectionNav items={navItems} />
+        <CaseAskBar />
 
         {/* -------------------------------------------------------- Hero */}
         <section id="conteudo" tabIndex={-1} className="pt-20 outline-none">
