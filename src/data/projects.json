@@ -118,5 +118,71 @@
     "name": "Hiato Fitocosméticos",
     "cover": "/projetos/hiato-fitocosmeticos/capa.png",
     "aspect": 2.954
+  },
+  {
+    "slug": "sanitastech",
+    "name": "SanitasTech",
+    "cover": "/projetos/sanitastech/capa.webp",
+    "aspect": 1.778
+  },
+  {
+    "slug": "lumen",
+    "name": "Lumen",
+    "cover": "/projetos/lumen/capa.webp",
+    "aspect": 1.778
+  },
+  {
+    "slug": "moral-no-bairro",
+    "name": "Moral no Bairro",
+    "cover": "/projetos/moral-no-bairro/capa.webp",
+    "aspect": 1.778
+  },
+  {
+    "slug": "pluvia",
+    "name": "Plúvia",
+    "cover": "/projetos/pluvia/capa.webp",
+    "aspect": 1.778
+  },
+  {
+    "slug": "sentinela-fiscal",
+    "name": "Sentinela Fiscal",
+    "cover": "/projetos/sentinela-fiscal/capa.webp",
+    "aspect": 1.778
+  },
+  {
+    "slug": "sentinela-cau-sp",
+    "name": "Sentinela Digital e Documental",
+    "cover": "/projetos/sentinela-cau-sp/capa.webp",
+    "aspect": 1.778
+  },
+  {
+    "slug": "iris",
+    "name": "Íris",
+    "cover": "/projetos/iris/capa.webp",
+    "aspect": 1.778
+  },
+  {
+    "slug": "mapa-estrategico-da-industria",
+    "name": "Mapa Estratégico da Indústria",
+    "cover": "/projetos/mapa-estrategico-da-industria/capa.webp",
+    "aspect": 1.778
+  },
+  {
+    "slug": "matriculas-sesi",
+    "name": "Matrículas SESI",
+    "cover": "/projetos/matriculas-sesi/capa.webp",
+    "aspect": 1.778
+  },
+  {
+    "slug": "gestao-estrategica-pco",
+    "name": "Planejamento e Controle da Operação (PCO)",
+    "cover": "/projetos/gestao-estrategica-pco/capa.webp",
+    "aspect": 1.778
+  },
+  {
+    "slug": "sossego",
+    "name": "Sossego",
+    "cover": "/projetos/sossego/capa.webp",
+    "aspect": 1.778
   }
 ]

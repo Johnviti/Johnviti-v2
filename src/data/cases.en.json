@@ -511,5 +511,201 @@
     "captionOne": "Best sellers open the home page — jabuticaba pulls the whole catalogue along.",
     "captionTwo": "Terracotta shows up only where you click; the rest of the palette stays in the background.",
     "websiteNote": "Natural, vegan cosmetics with jabuticaba at the heart of the line."
+  },
+  "sanitastech": {
+    "title": "SanitasTech",
+    "client": "HUB-UnB/Ebserh · with Zazen",
+    "category": "Web system · Hospital management",
+    "services": [
+      "Front-end",
+      "Technical leadership",
+      "Dashboard"
+    ],
+    "industries": [
+      "Healthcare",
+      "Public sector"
+    ],
+    "growthStage": "MVP",
+    "intro": "Smart inventory management built for the Brasília university hospital (HUB-UnB/Ebserh), still in development.",
+    "challenge": "Track the life cycle of supplies, from purchase to consumption, in real time, to cut waste, expiry losses and shortages. With this solution, Zazen Serviços de Comunicação won the Smart Hospital Inventory Management challenge of Finatec Contest 01/2026 (Digital Health Innovation; ABDI, Finatec and HUB-UnB/Ebserh; Prosas 17634), announced in December 2026, with a planned award of up to R$ 770,000 for a 12-month rollout.",
+    "approach": "I am the front-end technical lead, working together with Zazen."
+  },
+  "lumen": {
+    "title": "Lumen",
+    "client": "Personal project",
+    "category": "Web platform · Product analytics",
+    "services": [
+      "Product design",
+      "Front-end",
+      "Back-end"
+    ],
+    "industries": [
+      "Technology",
+      "Digital experience"
+    ],
+    "growthStage": "MVP",
+    "intro": "A digital experience intelligence platform that connects events, journeys, research and evidence.",
+    "challenge": "Data shows what happens in a product, but not why.",
+    "approach": "I built a single base where behavior, user tests and insights link back to evidence, to guide improvements."
+  },
+  "moral-no-bairro": {
+    "title": "Moral no Bairro",
+    "client": "Personal project · proposal for a Maceió audiovisual call",
+    "category": "Game · In-browser 3D",
+    "services": [
+      "Game design",
+      "Writing",
+      "Web development"
+    ],
+    "industries": [
+      "Audiovisual",
+      "Education"
+    ],
+    "growthStage": "Concept",
+    "intro": "An in-browser 3D game where Duda runs deliveries around the neighborhood and earns the neighbors’ trust.",
+    "challenge": "Talk about community, litter and urban risk in a way that makes people want to play to the end.",
+    "approach": "I built a neighborhood you explore by scooter or bike, with conversations, choices and group efforts that change your bond with the community."
+  },
+  "pluvia": {
+    "title": "Plúvia",
+    "client": "Personal project",
+    "category": "Web system · Climate and farming",
+    "services": [
+      "Product design",
+      "Web development",
+      "Data"
+    ],
+    "industries": [
+      "Agriculture",
+      "Climate"
+    ],
+    "growthStage": "MVP",
+    "intro": "Climate intelligence to plan farm work in Alagoas, with a seven-day forecast.",
+    "challenge": "Turn a weather forecast into a practical decision for growers.",
+    "approach": "I brought forecast, activity alerts, a field diary and forecast validation into a single dashboard."
+  },
+  "sentinela-fiscal": {
+    "title": "Sentinela Fiscal",
+    "client": "Proposal for a Sefaz-PI challenge",
+    "category": "Web system · Risk management",
+    "services": [
+      "Product design",
+      "Front-end",
+      "Data"
+    ],
+    "industries": [
+      "Public sector",
+      "Finance"
+    ],
+    "growthStage": "Concept",
+    "intro": "A state fiscal risk dashboard with alerts, scenarios and an audit trail.",
+    "challenge": "Spot risks to revenue and debt before they become losses.",
+    "approach": "I designed a prototype that crosses public signals, ranks risks and suggests what to watch."
+  },
+  "sentinela-cau-sp": {
+    "title": "Sentinela Digital and Documental",
+    "client": "Proposal for CAU/SP challenges",
+    "category": "Web system · Inspection",
+    "services": [
+      "Product design",
+      "Web development",
+      "Automation"
+    ],
+    "industries": [
+      "Architecture",
+      "Public sector"
+    ],
+    "growthStage": "Concept",
+    "intro": "Two inspection support tools: signals from public pages and document checking.",
+    "challenge": "Inspectors need to find irregular practice and check large folders without losing the evidence behind each finding.",
+    "approach": "I built two prototypes that rank cases, explain each signal and leave the decision to the inspector."
+  },
+  "iris": {
+    "title": "Íris",
+    "client": "Observatório da Indústria — FIEA",
+    "category": "Web system · AI assistant",
+    "services": [
+      "Front-end",
+      "UX",
+      "Accessibility"
+    ],
+    "industries": [
+      "Industry",
+      "Public data"
+    ],
+    "growthStage": "Institutional",
+    "intro": "An assistant to query and interpret public data about Alagoas in natural language.",
+    "challenge": "Give access to the Observatory data to people who do not master dashboards and spreadsheets.",
+    "approach": "I worked on the chat interface, with dark theme, high contrast and text size controls."
+  },
+  "mapa-estrategico-da-industria": {
+    "title": "Industry Strategic Map",
+    "client": "Observatório da Indústria — FIEA",
+    "category": "Web platform · Portal and dashboard",
+    "services": [
+      "Front-end",
+      "Dashboard",
+      "UX"
+    ],
+    "industries": [
+      "Industry"
+    ],
+    "growthStage": "Institutional",
+    "intro": "A platform that tracks the 2025–2032 Strategic Map of Industry in Alagoas.",
+    "challenge": "Show the progress of key factors, indicators and actions to the public and to those running the plan.",
+    "approach": "I worked on the public portal and the internal tracking dashboard."
+  },
+  "matriculas-sesi": {
+    "title": "SESI Enrollment",
+    "client": "SESI Alagoas — FIEA",
+    "category": "Web system · Dashboard",
+    "services": [
+      "Front-end",
+      "Dashboard",
+      "Data visualization"
+    ],
+    "industries": [
+      "Education"
+    ],
+    "growthStage": "Institutional",
+    "intro": "Dashboard for the SESI Alagoas enrollment campaign: seats, revenue and pace in one place.",
+    "challenge": "Track the campaign by school and grade and compare it with previous years.",
+    "approach": "I worked on the dashboard, with indicators, a seats table, comparisons and a focus mode for each chart."
+  },
+  "gestao-estrategica-pco": {
+    "title": "Operations Planning and Control (PCO)",
+    "client": "Observatório da Indústria — FIEA",
+    "category": "Web system · Dashboard",
+    "services": [
+      "Front-end",
+      "Dashboard",
+      "Data visualization"
+    ],
+    "industries": [
+      "Industry",
+      "Management"
+    ],
+    "growthStage": "Institutional",
+    "intro": "A dashboard that follows operations from the sales funnel to contract delivery.",
+    "challenge": "See on one screen what is being negotiated, contracted, scheduled and delivered.",
+    "approach": "I worked on the dashboards: sales engine, production floor, targets and a drill-down for each stage."
+  },
+  "sossego": {
+    "title": "Sossego",
+    "client": "Pando",
+    "category": "Web app and landing page · IoT",
+    "services": [
+      "Front-end",
+      "Landing page",
+      "UX"
+    ],
+    "industries": [
+      "Agriculture",
+      "IoT"
+    ],
+    "growthStage": "MVP",
+    "intro": "Assisted growing: the controller handles light, watering and climate, and the app shows what is going on.",
+    "challenge": "Lower the risk of losing a cycle to watering, light or climate failures.",
+    "approach": "I worked on the monitoring app and the product landing page."
   }
 }

@@ -2327,6 +2327,1321 @@
         "avatar": null,
         "pages": null
       }
+    },
+    {
+      "slug": "sanitastech",
+      "title": "SanitasTech",
+      "client": "HUB-UnB/Ebserh · em conjunto com a Zazen",
+      "category": "Sistema web · Gestão hospitalar",
+      "year": "2026",
+      "services": [
+        "Front-end",
+        "Liderança técnica",
+        "Dashboard"
+      ],
+      "industries": [
+        "Saúde",
+        "Setor público"
+      ],
+      "growthStage": "MVP",
+      "cover": "/projetos/sanitastech/capa.webp",
+      "visualIdentity": {
+        "secondaryImage": {
+          "src": "/projetos/sanitastech/tela-1.png",
+          "alt": "Tela do projeto SanitasTech",
+          "caption": "Gestão inteligente de estoques desenvolvida para o hospital universitário de Brasília (HUB-UnB/Ebserh), ainda em desenvolvimento."
+        },
+        "colors": {
+          "primary": {
+            "name": "Azul",
+            "hex": "#002A66"
+          },
+          "background": {
+            "name": "Fundo",
+            "hex": "#FFFFFF"
+          },
+          "text": {
+            "name": "Texto",
+            "hex": "#000000"
+          },
+          "additional": [
+            {
+              "name": "Azul médio",
+              "hex": "#1F54A8"
+            },
+            {
+              "name": "Azul claro",
+              "hex": "#DCE6F7"
+            }
+          ],
+          "gradient": null
+        },
+        "brandAsset": {
+          "type": "logo",
+          "src-img": null,
+          "bgColor": "#FFFFFF",
+          "alt": "Marca do projeto SanitasTech",
+          "title": "SanitasTech",
+          "monogram": "ST"
+        },
+        "typography": {
+          "primary": {
+            "family": "Inter",
+            "usage": "Títulos e interface",
+            "weights": [
+              400,
+              600,
+              700
+            ]
+          },
+          "sample": {
+            "uppercase": "SANITASTECH",
+            "lowercase": "sanitastech",
+            "title": "SanitasTech",
+            "text": "Gestão inteligente de estoques desenvolvida para o hospital universitário de Brasília (HUB-UnB/Ebserh), ainda em desenvolvimento."
+          }
+        },
+        "icons": {
+          "library": "Lucide Icons",
+          "package": "lucide-react",
+          "website": "https://lucide.dev",
+          "items": [
+            "LayoutDashboard",
+            "Search",
+            "AlertTriangle",
+            "BarChart3",
+            "ShieldCheck"
+          ]
+        }
+      },
+      "learnings": null,
+      "intro": "Gestão inteligente de estoques desenvolvida para o hospital universitário de Brasília (HUB-UnB/Ebserh), ainda em desenvolvimento.",
+      "challenge": "Rastrear o ciclo de vida dos insumos, da compra ao consumo, em tempo real, para reduzir desperdício, perda por validade e falta. Com a solução, a Zazen Serviços de Comunicação venceu o desafio de Gestão Inteligente de Estoques Hospitalares do Concurso Finatec nº 01/2026 (Inovação em Saúde Digital; ABDI, Finatec e HUB-UnB/Ebserh; Prosas 17634), anunciado em dezembro de 2026, com premiação prevista de até R$ 770.000,00 para implantação em 12 meses.",
+      "approach": "Atuo como líder técnico no front-end, em conjunto com a empresa Zazen.",
+      "captionOne": null,
+      "captionTwo": null,
+      "websiteNote": null,
+      "testimonial": null,
+      "showcase": {
+        "bento": null,
+        "grid": null,
+        "full": null,
+        "pages": null,
+        "mockups": [
+          {
+            "src": "/projetos/sanitastech/tela-1.png",
+            "title": "Dashboard operacional"
+          },
+          {
+            "src": "/projetos/sanitastech/tela-2.png",
+            "title": "Rastreabilidade por lote"
+          },
+          {
+            "src": "/projetos/sanitastech/tela-3.png",
+            "title": "Sugestões de reposição"
+          },
+          {
+            "src": "/projetos/sanitastech/tela-4.png",
+            "title": "Detalhe do material"
+          }
+        ],
+        "testimonialImage": null,
+        "avatar": null
+      }
+    },
+    {
+      "slug": "lumen",
+      "title": "Lumen",
+      "client": "Projeto pessoal",
+      "category": "Plataforma web · Product analytics",
+      "year": "2026",
+      "services": [
+        "Design de produto",
+        "Front-end",
+        "Back-end"
+      ],
+      "industries": [
+        "Tecnologia",
+        "Experiência digital"
+      ],
+      "growthStage": "MVP",
+      "cover": "/projetos/lumen/capa.webp",
+      "visualIdentity": {
+        "secondaryImage": {
+          "src": "/projetos/lumen/tela-1.png",
+          "alt": "Tela do projeto Lumen",
+          "caption": "Plataforma de inteligência de experiência digital que conecta eventos, jornadas, pesquisa e evidências."
+        },
+        "colors": {
+          "primary": {
+            "name": "Laranja",
+            "hex": "#C2410C"
+          },
+          "background": {
+            "name": "Fundo",
+            "hex": "#F2F2EE"
+          },
+          "text": {
+            "name": "Texto",
+            "hex": "#15181C"
+          },
+          "additional": [
+            {
+              "name": "Laranja escuro",
+              "hex": "#B23A0C"
+            },
+            {
+              "name": "Laranja claro",
+              "hex": "#FBDCCB"
+            }
+          ],
+          "gradient": null
+        },
+        "brandAsset": {
+          "type": "logo",
+          "src-img": null,
+          "bgColor": "#FFFFFF",
+          "alt": "Marca do projeto Lumen",
+          "title": "Lumen",
+          "monogram": "LU"
+        },
+        "typography": {
+          "primary": {
+            "family": "Geist",
+            "usage": "Títulos e interface",
+            "weights": [
+              400,
+              600,
+              700
+            ]
+          },
+          "sample": {
+            "uppercase": "LUMEN",
+            "lowercase": "lumen",
+            "title": "Lumen",
+            "text": "Plataforma de inteligência de experiência digital que conecta eventos, jornadas, pesquisa e evidências."
+          }
+        },
+        "icons": {
+          "library": "Lucide Icons",
+          "package": "lucide-react",
+          "website": "https://lucide.dev",
+          "items": [
+            "TrendingUp",
+            "MousePointerClick",
+            "MessageSquare",
+            "Search",
+            "BarChart3"
+          ]
+        }
+      },
+      "learnings": null,
+      "intro": "Plataforma de inteligência de experiência digital que conecta eventos, jornadas, pesquisa e evidências.",
+      "challenge": "Os dados mostram o que acontece no produto, mas não explicam por quê.",
+      "approach": "Criei uma base única em que comportamento, testes com usuários e insights se ligam a evidências, para decidir melhorias.",
+      "captionOne": null,
+      "captionTwo": null,
+      "websiteNote": null,
+      "testimonial": null,
+      "showcase": {
+        "bento": null,
+        "grid": null,
+        "full": null,
+        "pages": null,
+        "mockups": [
+          {
+            "src": "/projetos/lumen/tela-1.png",
+            "title": "Funis"
+          },
+          {
+            "src": "/projetos/lumen/tela-2.png",
+            "title": "Heatmaps de testes"
+          },
+          {
+            "src": "/projetos/lumen/tela-3.png",
+            "title": "Engajamento"
+          },
+          {
+            "src": "/projetos/lumen/tela-4.png",
+            "title": "Tema escuro"
+          }
+        ],
+        "testimonialImage": null,
+        "avatar": null
+      }
+    },
+    {
+      "slug": "moral-no-bairro",
+      "title": "Moral no Bairro",
+      "client": "Projeto pessoal · proposta para edital de audiovisual de Maceió",
+      "category": "Jogo · 3D no navegador",
+      "year": "2026",
+      "services": [
+        "Game design",
+        "Roteiro",
+        "Desenvolvimento web"
+      ],
+      "industries": [
+        "Audiovisual",
+        "Educação"
+      ],
+      "growthStage": "Conceito",
+      "cover": "/projetos/moral-no-bairro/capa.webp",
+      "visualIdentity": {
+        "secondaryImage": {
+          "src": "/projetos/moral-no-bairro/tela-1.png",
+          "alt": "Tela do projeto Moral no Bairro",
+          "caption": "Jogo 3D de navegador em que Duda faz entregas pelo bairro e ganha a confiança dos vizinhos."
+        },
+        "colors": {
+          "primary": {
+            "name": "Amarelo sol",
+            "hex": "#FFC93C"
+          },
+          "background": {
+            "name": "Fundo",
+            "hex": "#FFF6E3"
+          },
+          "text": {
+            "name": "Texto",
+            "hex": "#2B1D1A"
+          },
+          "additional": [
+            {
+              "name": "Barro",
+              "hex": "#D9572B"
+            },
+            {
+              "name": "Água",
+              "hex": "#1F6F80"
+            }
+          ],
+          "gradient": null
+        },
+        "brandAsset": {
+          "type": "logo",
+          "src-img": null,
+          "bgColor": "#FFFFFF",
+          "alt": "Marca do projeto Moral no Bairro",
+          "title": "Moral no Bairro",
+          "monogram": "MB"
+        },
+        "typography": {
+          "primary": {
+            "family": "Trebuchet MS",
+            "usage": "Títulos e interface",
+            "weights": [
+              400,
+              600,
+              700
+            ]
+          },
+          "sample": {
+            "uppercase": "MORAL NO BAIRRO",
+            "lowercase": "moral no bairro",
+            "title": "Moral no Bairro",
+            "text": "Jogo 3D de navegador em que Duda faz entregas pelo bairro e ganha a confiança dos vizinhos."
+          }
+        },
+        "icons": {
+          "library": "Lucide Icons",
+          "package": "lucide-react",
+          "website": "https://lucide.dev",
+          "items": [
+            "Map",
+            "Users",
+            "Waves",
+            "Sun",
+            "MessageCircle"
+          ]
+        }
+      },
+      "learnings": null,
+      "intro": "Jogo 3D de navegador em que Duda faz entregas pelo bairro e ganha a confiança dos vizinhos.",
+      "challenge": "Falar de convivência, lixo e risco urbano de um jeito que dê vontade de jogar até o fim.",
+      "approach": "Construí um bairro explorável de patinete ou bicicleta, com conversas, decisões e mutirões que mudam a relação com a comunidade.",
+      "captionOne": null,
+      "captionTwo": null,
+      "websiteNote": null,
+      "testimonial": null,
+      "showcase": {
+        "bento": null,
+        "grid": null,
+        "full": null,
+        "pages": null,
+        "mockups": [
+          {
+            "src": "/projetos/moral-no-bairro/tela-1.png",
+            "title": "Duda na orla"
+          },
+          {
+            "src": "/projetos/moral-no-bairro/tela-2.png",
+            "title": "Decisão na rede de pesca"
+          },
+          {
+            "src": "/projetos/moral-no-bairro/tela-3.png",
+            "title": "Mutirão no canal"
+          },
+          {
+            "src": "/projetos/moral-no-bairro/tela-4.png",
+            "title": "Ciclovia da orla"
+          }
+        ],
+        "testimonialImage": null,
+        "avatar": null
+      }
+    },
+    {
+      "slug": "pluvia",
+      "title": "Plúvia",
+      "client": "Projeto pessoal",
+      "category": "Sistema web · Clima e agricultura",
+      "year": "2026",
+      "services": [
+        "Design de produto",
+        "Desenvolvimento web",
+        "Dados"
+      ],
+      "industries": [
+        "Agricultura",
+        "Clima"
+      ],
+      "growthStage": "MVP",
+      "cover": "/projetos/pluvia/capa.webp",
+      "visualIdentity": {
+        "secondaryImage": {
+          "src": "/projetos/pluvia/tela-1.png",
+          "alt": "Tela do projeto Plúvia",
+          "caption": "Inteligência climática para planejar atividades agrícolas em Alagoas, com previsão de sete dias."
+        },
+        "colors": {
+          "primary": {
+            "name": "Verde",
+            "hex": "#224732"
+          },
+          "background": {
+            "name": "Fundo",
+            "hex": "#F6F8F2"
+          },
+          "text": {
+            "name": "Texto",
+            "hex": "#20392E"
+          },
+          "additional": [
+            {
+              "name": "Sálvia",
+              "hex": "#CDD7CB"
+            }
+          ],
+          "gradient": null
+        },
+        "brandAsset": {
+          "type": "logo",
+          "src-img": null,
+          "bgColor": "#FFFFFF",
+          "alt": "Marca do projeto Plúvia",
+          "title": "Plúvia",
+          "monogram": "PV"
+        },
+        "typography": {
+          "primary": {
+            "family": "DM Sans",
+            "usage": "Títulos e interface",
+            "weights": [
+              400,
+              600,
+              700
+            ]
+          },
+          "sample": {
+            "uppercase": "PLÚVIA",
+            "lowercase": "plúvia",
+            "title": "Plúvia",
+            "text": "Inteligência climática para planejar atividades agrícolas em Alagoas, com previsão de sete dias."
+          }
+        },
+        "icons": {
+          "library": "Lucide Icons",
+          "package": "lucide-react",
+          "website": "https://lucide.dev",
+          "items": [
+            "CloudSun",
+            "Leaf",
+            "Wind",
+            "Calendar",
+            "Bell"
+          ]
+        }
+      },
+      "learnings": null,
+      "intro": "Inteligência climática para planejar atividades agrícolas em Alagoas, com previsão de sete dias.",
+      "challenge": "Transformar previsão do tempo em decisão prática para quem planta.",
+      "approach": "Juntei previsão, alertas por atividade, diário de campo e validação do que foi previsto em um só painel.",
+      "captionOne": null,
+      "captionTwo": null,
+      "websiteNote": null,
+      "testimonial": null,
+      "showcase": {
+        "bento": null,
+        "grid": null,
+        "full": null,
+        "pages": null,
+        "mockups": [
+          {
+            "src": "/projetos/pluvia/tela-1.png",
+            "title": "Alertas agrícolas"
+          },
+          {
+            "src": "/projetos/pluvia/tela-2.png",
+            "title": "Histórico de previsões"
+          },
+          {
+            "src": "/projetos/pluvia/tela-3.png",
+            "title": "Diário de campo"
+          },
+          {
+            "src": "/projetos/pluvia/tela-4.png",
+            "title": "Validação técnica"
+          }
+        ],
+        "testimonialImage": null,
+        "avatar": null
+      }
+    },
+    {
+      "slug": "sentinela-fiscal",
+      "title": "Sentinela Fiscal",
+      "client": "Proposta para desafio da Sefaz-PI",
+      "category": "Sistema web · Gestão de riscos",
+      "year": "2026",
+      "services": [
+        "Design de produto",
+        "Front-end",
+        "Dados"
+      ],
+      "industries": [
+        "Setor público",
+        "Finanças"
+      ],
+      "growthStage": "Conceito",
+      "cover": "/projetos/sentinela-fiscal/capa.webp",
+      "visualIdentity": {
+        "secondaryImage": {
+          "src": "/projetos/sentinela-fiscal/tela-1.png",
+          "alt": "Tela do projeto Sentinela Fiscal",
+          "caption": "Painel de riscos fiscais do Estado, com alertas, cenários e trilha de auditoria."
+        },
+        "colors": {
+          "primary": {
+            "name": "Violeta",
+            "hex": "#4F3CD8"
+          },
+          "background": {
+            "name": "Fundo",
+            "hex": "#E8EAEE"
+          },
+          "text": {
+            "name": "Texto",
+            "hex": "#0B1420"
+          },
+          "additional": [
+            {
+              "name": "Noite",
+              "hex": "#030C17"
+            },
+            {
+              "name": "Crítico",
+              "hex": "#C8232F"
+            }
+          ],
+          "gradient": null
+        },
+        "brandAsset": {
+          "type": "logo",
+          "src-img": null,
+          "bgColor": "#FFFFFF",
+          "alt": "Marca do projeto Sentinela Fiscal",
+          "title": "Sentinela Fiscal",
+          "monogram": "SF"
+        },
+        "typography": {
+          "primary": {
+            "family": "Geist",
+            "usage": "Títulos e interface",
+            "weights": [
+              400,
+              600,
+              700
+            ]
+          },
+          "sample": {
+            "uppercase": "SENTINELA FISCAL",
+            "lowercase": "sentinela fiscal",
+            "title": "Sentinela Fiscal",
+            "text": "Painel de riscos fiscais do Estado, com alertas, cenários e trilha de auditoria."
+          }
+        },
+        "icons": {
+          "library": "Lucide Icons",
+          "package": "lucide-react",
+          "website": "https://lucide.dev",
+          "items": [
+            "ShieldCheck",
+            "AlertTriangle",
+            "TrendingUp",
+            "Bell",
+            "FileText"
+          ]
+        }
+      },
+      "learnings": null,
+      "intro": "Painel de riscos fiscais do Estado, com alertas, cenários e trilha de auditoria.",
+      "challenge": "Perceber riscos à arrecadação e à dívida antes que virem perda.",
+      "approach": "Desenhei um protótipo que cruza sinais públicos, prioriza os riscos e sugere o que acompanhar.",
+      "captionOne": null,
+      "captionTwo": null,
+      "websiteNote": null,
+      "testimonial": null,
+      "showcase": {
+        "bento": null,
+        "grid": null,
+        "full": null,
+        "pages": null,
+        "mockups": [
+          {
+            "src": "/projetos/sentinela-fiscal/tela-1.png",
+            "title": "Riscos"
+          },
+          {
+            "src": "/projetos/sentinela-fiscal/tela-2.png",
+            "title": "Cenários"
+          },
+          {
+            "src": "/projetos/sentinela-fiscal/tela-3.png",
+            "title": "Previsões e alertas"
+          },
+          {
+            "src": "/projetos/sentinela-fiscal/tela-4.png",
+            "title": "Assistente"
+          }
+        ],
+        "testimonialImage": null,
+        "avatar": null
+      }
+    },
+    {
+      "slug": "sentinela-cau-sp",
+      "title": "Sentinela Digital e Documental",
+      "client": "Proposta para desafios do CAU/SP",
+      "category": "Sistema web · Fiscalização",
+      "year": "2026",
+      "services": [
+        "Design de produto",
+        "Desenvolvimento web",
+        "Automação"
+      ],
+      "industries": [
+        "Arquitetura e Urbanismo",
+        "Setor público"
+      ],
+      "growthStage": "Conceito",
+      "cover": "/projetos/sentinela-cau-sp/capa.webp",
+      "visualIdentity": {
+        "secondaryImage": {
+          "src": "/projetos/sentinela-cau-sp/tela-1.png",
+          "alt": "Tela do projeto Sentinela Digital e Documental",
+          "caption": "Duas soluções de apoio à fiscalização: indícios em páginas públicas e conferência de documentos."
+        },
+        "colors": {
+          "primary": {
+            "name": "Noite",
+            "hex": "#0B1420"
+          },
+          "background": {
+            "name": "Fundo",
+            "hex": "#E8EAEE"
+          },
+          "text": {
+            "name": "Texto",
+            "hex": "#0B1420"
+          },
+          "additional": [
+            {
+              "name": "Verde",
+              "hex": "#17633D"
+            },
+            {
+              "name": "Alerta",
+              "hex": "#B23A08"
+            }
+          ],
+          "gradient": null
+        },
+        "brandAsset": {
+          "type": "logo",
+          "src-img": null,
+          "bgColor": "#FFFFFF",
+          "alt": "Marca do projeto Sentinela Digital e Documental",
+          "title": "Sentinela Digital e Documental",
+          "monogram": "SD"
+        },
+        "typography": {
+          "primary": {
+            "family": "Geist",
+            "usage": "Títulos e interface",
+            "weights": [
+              400,
+              600,
+              700
+            ]
+          },
+          "sample": {
+            "uppercase": "SENTINELA DIGITAL E DOCUMENTAL",
+            "lowercase": "sentinela digital e documental",
+            "title": "Sentinela Digital e Documental",
+            "text": "Duas soluções de apoio à fiscalização: indícios em páginas públicas e conferência de documentos."
+          }
+        },
+        "icons": {
+          "library": "Lucide Icons",
+          "package": "lucide-react",
+          "website": "https://lucide.dev",
+          "items": [
+            "ShieldCheck",
+            "Search",
+            "FileText",
+            "Eye",
+            "ListOrdered"
+          ]
+        }
+      },
+      "learnings": null,
+      "intro": "Duas soluções de apoio à fiscalização: indícios em páginas públicas e conferência de documentos.",
+      "challenge": "Fiscais precisam achar exercício irregular e conferir pastas grandes sem perder a prova de cada achado.",
+      "approach": "Criei dois protótipos que priorizam os casos, mostram o motivo de cada indício e deixam a decisão com o fiscal.",
+      "captionOne": null,
+      "captionTwo": null,
+      "websiteNote": null,
+      "testimonial": null,
+      "showcase": {
+        "bento": null,
+        "grid": null,
+        "full": null,
+        "pages": null,
+        "mockups": [
+          {
+            "src": "/projetos/sentinela-cau-sp/tela-1.png",
+            "title": "Detalhe do indício"
+          },
+          {
+            "src": "/projetos/sentinela-cau-sp/tela-2.png",
+            "title": "Vigilância de reincidência"
+          },
+          {
+            "src": "/projetos/sentinela-cau-sp/tela-3.png",
+            "title": "Planilha priorizada"
+          },
+          {
+            "src": "/projetos/sentinela-cau-sp/tela-4.png",
+            "title": "Ambiente com indícios"
+          }
+        ],
+        "testimonialImage": null,
+        "avatar": null
+      }
+    },
+    {
+      "slug": "iris",
+      "title": "Íris",
+      "client": "Observatório da Indústria — FIEA",
+      "category": "Sistema web · Assistente de IA",
+      "year": "2026",
+      "services": [
+        "Front-end",
+        "UX",
+        "Acessibilidade"
+      ],
+      "industries": [
+        "Indústria",
+        "Dados públicos"
+      ],
+      "growthStage": "Institucional",
+      "cover": "/projetos/iris/capa.webp",
+      "visualIdentity": {
+        "secondaryImage": {
+          "src": "/projetos/iris/tela-1.png",
+          "alt": "Tela do projeto Íris",
+          "caption": "Assistente para consultar e interpretar dados públicos sobre Alagoas em linguagem natural."
+        },
+        "colors": {
+          "primary": {
+            "name": "Azul institucional",
+            "hex": "#0C4DA2"
+          },
+          "background": {
+            "name": "Fundo",
+            "hex": "#FFFFFF"
+          },
+          "text": {
+            "name": "Texto",
+            "hex": "#111827"
+          },
+          "additional": [
+            {
+              "name": "Azul",
+              "hex": "#1577C4"
+            },
+            {
+              "name": "Azul claro",
+              "hex": "#5AA9F0"
+            }
+          ],
+          "gradient": null
+        },
+        "brandAsset": {
+          "type": "logo",
+          "src-img": null,
+          "bgColor": "#FFFFFF",
+          "alt": "Marca do projeto Íris",
+          "title": "Íris",
+          "monogram": "IR"
+        },
+        "typography": {
+          "primary": {
+            "family": "Inter",
+            "usage": "Títulos e interface",
+            "weights": [
+              400,
+              600,
+              700
+            ]
+          },
+          "sample": {
+            "uppercase": "ÍRIS",
+            "lowercase": "íris",
+            "title": "Íris",
+            "text": "Assistente para consultar e interpretar dados públicos sobre Alagoas em linguagem natural."
+          }
+        },
+        "icons": {
+          "library": "Lucide Icons",
+          "package": "lucide-react",
+          "website": "https://lucide.dev",
+          "items": [
+            "Bot",
+            "MessageSquare",
+            "Send",
+            "Sparkles",
+            "BarChart3"
+          ]
+        }
+      },
+      "learnings": null,
+      "intro": "Assistente para consultar e interpretar dados públicos sobre Alagoas em linguagem natural.",
+      "challenge": "Dar acesso aos dados do Observatório a quem não domina painéis e planilhas.",
+      "approach": "Trabalhei na interface de conversa, com tema escuro, alto contraste e ajuste do tamanho do texto.",
+      "captionOne": null,
+      "captionTwo": null,
+      "websiteNote": null,
+      "testimonial": null,
+      "showcase": {
+        "bento": null,
+        "grid": null,
+        "full": null,
+        "pages": [
+          "/projetos/iris/tela-4.png"
+        ],
+        "mockups": [
+          {
+            "src": "/projetos/iris/tela-1.png",
+            "title": "Entrada"
+          },
+          {
+            "src": "/projetos/iris/tela-2.png",
+            "title": "Tema escuro"
+          },
+          {
+            "src": "/projetos/iris/tela-3.png",
+            "title": "Alto contraste"
+          }
+        ],
+        "testimonialImage": null,
+        "avatar": null
+      }
+    },
+    {
+      "slug": "mapa-estrategico-da-industria",
+      "title": "Mapa Estratégico da Indústria",
+      "client": "Observatório da Indústria — FIEA",
+      "category": "Plataforma web · Portal e dashboard",
+      "year": "2026",
+      "services": [
+        "Front-end",
+        "Dashboard",
+        "UX"
+      ],
+      "industries": [
+        "Indústria"
+      ],
+      "growthStage": "Institucional",
+      "cover": "/projetos/mapa-estrategico-da-industria/capa.webp",
+      "visualIdentity": {
+        "secondaryImage": {
+          "src": "/projetos/mapa-estrategico-da-industria/tela-1.png",
+          "alt": "Tela do projeto Mapa Estratégico da Indústria",
+          "caption": "Plataforma que acompanha o Mapa Estratégico da Indústria de Alagoas 2025–2032."
+        },
+        "colors": {
+          "primary": {
+            "name": "Azul",
+            "hex": "#1A4B9F"
+          },
+          "background": {
+            "name": "Fundo",
+            "hex": "#FFFFFF"
+          },
+          "text": {
+            "name": "Texto",
+            "hex": "#1E293B"
+          },
+          "additional": [
+            {
+              "name": "Azul vivo",
+              "hex": "#0091D6"
+            },
+            {
+              "name": "Cinza",
+              "hex": "#64748B"
+            }
+          ],
+          "gradient": null
+        },
+        "brandAsset": {
+          "type": "logo",
+          "src-img": null,
+          "bgColor": "#FFFFFF",
+          "alt": "Marca do projeto Mapa Estratégico da Indústria",
+          "title": "Mapa Estratégico da Indústria",
+          "monogram": "ME"
+        },
+        "typography": {
+          "primary": {
+            "family": "Inter",
+            "usage": "Títulos e interface",
+            "weights": [
+              400,
+              600,
+              700
+            ]
+          },
+          "sample": {
+            "uppercase": "MAPA ESTRATÉGICO DA INDÚSTRIA",
+            "lowercase": "mapa estratégico da indústria",
+            "title": "Mapa Estratégico da Indústria",
+            "text": "Plataforma que acompanha o Mapa Estratégico da Indústria de Alagoas 2025–2032."
+          }
+        },
+        "icons": {
+          "library": "Lucide Icons",
+          "package": "lucide-react",
+          "website": "https://lucide.dev",
+          "items": [
+            "Map",
+            "Factory",
+            "BarChart3",
+            "ListOrdered",
+            "TrendingUp"
+          ]
+        }
+      },
+      "learnings": null,
+      "intro": "Plataforma que acompanha o Mapa Estratégico da Indústria de Alagoas 2025–2032.",
+      "challenge": "Mostrar o andamento de fatores, indicadores e ações para o público e para quem executa o plano.",
+      "approach": "Trabalhei no portal público e no painel interno de acompanhamento.",
+      "captionOne": null,
+      "captionTwo": null,
+      "websiteNote": null,
+      "testimonial": null,
+      "showcase": {
+        "bento": null,
+        "grid": null,
+        "full": null,
+        "pages": null,
+        "mockups": [
+          {
+            "src": "/projetos/mapa-estrategico-da-industria/tela-1.png",
+            "title": "Fator-chave no portal público"
+          },
+          {
+            "src": "/projetos/mapa-estrategico-da-industria/tela-2.png",
+            "title": "Indicadores"
+          },
+          {
+            "src": "/projetos/mapa-estrategico-da-industria/tela-3.png",
+            "title": "Painel interno"
+          },
+          {
+            "src": "/projetos/mapa-estrategico-da-industria/tela-4.png",
+            "title": "Fatores-chave"
+          }
+        ],
+        "testimonialImage": null,
+        "avatar": null
+      }
+    },
+    {
+      "slug": "matriculas-sesi",
+      "title": "Matrículas SESI",
+      "client": "SESI Alagoas — FIEA",
+      "category": "Sistema web · Dashboard",
+      "year": "2026",
+      "services": [
+        "Front-end",
+        "Dashboard",
+        "Visualização de dados"
+      ],
+      "industries": [
+        "Educação"
+      ],
+      "growthStage": "Institucional",
+      "cover": "/projetos/matriculas-sesi/capa.webp",
+      "visualIdentity": {
+        "secondaryImage": {
+          "src": "/projetos/matriculas-sesi/tela-1.png",
+          "alt": "Tela do projeto Matrículas SESI",
+          "caption": "Painel da campanha de matrículas do SESI Alagoas: vagas, receita e ritmo em um só lugar."
+        },
+        "colors": {
+          "primary": {
+            "name": "Azul",
+            "hex": "#164193"
+          },
+          "background": {
+            "name": "Fundo",
+            "hex": "#0B387A"
+          },
+          "text": {
+            "name": "Texto",
+            "hex": "#FFFFFF"
+          },
+          "additional": [
+            {
+              "name": "Verde",
+              "hex": "#50AF31"
+            },
+            {
+              "name": "Ciano",
+              "hex": "#1BB4B6"
+            }
+          ],
+          "gradient": null
+        },
+        "brandAsset": {
+          "type": "logo",
+          "src-img": null,
+          "bgColor": "#FFFFFF",
+          "alt": "Marca do projeto Matrículas SESI",
+          "title": "Matrículas SESI",
+          "monogram": "MS"
+        },
+        "typography": {
+          "primary": {
+            "family": "Segoe UI",
+            "usage": "Títulos e interface",
+            "weights": [
+              400,
+              600,
+              700
+            ]
+          },
+          "sample": {
+            "uppercase": "MATRÍCULAS SESI",
+            "lowercase": "matrículas sesi",
+            "title": "Matrículas SESI",
+            "text": "Painel da campanha de matrículas do SESI Alagoas: vagas, receita e ritmo em um só lugar."
+          }
+        },
+        "icons": {
+          "library": "Lucide Icons",
+          "package": "lucide-react",
+          "website": "https://lucide.dev",
+          "items": [
+            "School",
+            "BarChart3",
+            "TrendingUp",
+            "Filter",
+            "Users"
+          ]
+        }
+      },
+      "learnings": null,
+      "intro": "Painel da campanha de matrículas do SESI Alagoas: vagas, receita e ritmo em um só lugar.",
+      "challenge": "Acompanhar a campanha por escola e série e comparar com os anos anteriores.",
+      "approach": "Trabalhei no painel, com indicadores, tabela de vagas, comparativos e modo foco para cada gráfico.",
+      "captionOne": null,
+      "captionTwo": null,
+      "websiteNote": null,
+      "testimonial": null,
+      "showcase": {
+        "bento": null,
+        "grid": null,
+        "full": null,
+        "pages": null,
+        "mockups": [
+          {
+            "src": "/projetos/matriculas-sesi/tela-1.png",
+            "title": "Monitoramento das vagas"
+          },
+          {
+            "src": "/projetos/matriculas-sesi/tela-2.png",
+            "title": "Matrículas acumuladas"
+          },
+          {
+            "src": "/projetos/matriculas-sesi/tela-3.png",
+            "title": "Marketing e vendas"
+          },
+          {
+            "src": "/projetos/matriculas-sesi/tela-4.png",
+            "title": "Entrada"
+          }
+        ],
+        "testimonialImage": null,
+        "avatar": null
+      }
+    },
+    {
+      "slug": "gestao-estrategica-pco",
+      "title": "Planejamento e Controle da Operação (PCO)",
+      "client": "Observatório da Indústria — FIEA",
+      "category": "Sistema web · Dashboard",
+      "year": "2026",
+      "services": [
+        "Front-end",
+        "Dashboard",
+        "Visualização de dados"
+      ],
+      "industries": [
+        "Indústria",
+        "Gestão"
+      ],
+      "growthStage": "Institucional",
+      "cover": "/projetos/gestao-estrategica-pco/capa.webp",
+      "visualIdentity": {
+        "secondaryImage": {
+          "src": "/projetos/gestao-estrategica-pco/tela-1.png",
+          "alt": "Tela do projeto Planejamento e Controle da Operação (PCO)",
+          "caption": "Painel que acompanha a operação do funil de vendas à execução dos contratos."
+        },
+        "colors": {
+          "primary": {
+            "name": "Azul marinho",
+            "hex": "#172A49"
+          },
+          "background": {
+            "name": "Fundo",
+            "hex": "#D3D5D7"
+          },
+          "text": {
+            "name": "Texto",
+            "hex": "#0F2F5C"
+          },
+          "additional": [
+            {
+              "name": "Azul claro",
+              "hex": "#A7D8FF"
+            }
+          ],
+          "gradient": null
+        },
+        "brandAsset": {
+          "type": "logo",
+          "src-img": null,
+          "bgColor": "#FFFFFF",
+          "alt": "Marca do projeto Planejamento e Controle da Operação (PCO)",
+          "title": "Planejamento e Controle da Operação (PCO)",
+          "monogram": "PC"
+        },
+        "typography": {
+          "primary": {
+            "family": "Segoe UI",
+            "usage": "Títulos e interface",
+            "weights": [
+              400,
+              600,
+              700
+            ]
+          },
+          "sample": {
+            "uppercase": "PLANEJAMENTO E CONTROLE DA OPERAÇÃO (PCO)",
+            "lowercase": "planejamento e controle da operação (pco)",
+            "title": "Planejamento e Controle da Operação (PCO)",
+            "text": "Painel que acompanha a operação do funil de vendas à execução dos contratos."
+          }
+        },
+        "icons": {
+          "library": "Lucide Icons",
+          "package": "lucide-react",
+          "website": "https://lucide.dev",
+          "items": [
+            "LayoutDashboard",
+            "BarChart3",
+            "Filter",
+            "Factory",
+            "Download"
+          ]
+        }
+      },
+      "learnings": null,
+      "intro": "Painel que acompanha a operação do funil de vendas à execução dos contratos.",
+      "challenge": "Enxergar em uma tela o que está em negociação, contratado, programado e executado.",
+      "approach": "Trabalhei nos painéis, com a máquina de vendas, a fábrica de produção, metas e detalhamento por fase.",
+      "captionOne": null,
+      "captionTwo": null,
+      "websiteNote": null,
+      "testimonial": null,
+      "showcase": {
+        "bento": null,
+        "grid": null,
+        "full": null,
+        "pages": null,
+        "mockups": [
+          {
+            "src": "/projetos/gestao-estrategica-pco/tela-1.png",
+            "title": "Metas de vendas"
+          },
+          {
+            "src": "/projetos/gestao-estrategica-pco/tela-2.png",
+            "title": "Tecnologia e inovação"
+          },
+          {
+            "src": "/projetos/gestao-estrategica-pco/tela-3.png",
+            "title": "Funil: negociação"
+          },
+          {
+            "src": "/projetos/gestao-estrategica-pco/tela-4.png",
+            "title": "Análise de contratos"
+          }
+        ],
+        "testimonialImage": null,
+        "avatar": null
+      }
+    },
+    {
+      "slug": "sossego",
+      "title": "Sossego",
+      "client": "Pando",
+      "category": "App web e landing page · IoT",
+      "year": "2026",
+      "services": [
+        "Front-end",
+        "Landing page",
+        "UX"
+      ],
+      "industries": [
+        "Agricultura",
+        "IoT"
+      ],
+      "growthStage": "MVP",
+      "cover": "/projetos/sossego/capa.webp",
+      "visualIdentity": {
+        "secondaryImage": {
+          "src": "/projetos/sossego/tela-1.png",
+          "alt": "Tela do projeto Sossego",
+          "caption": "Cultivo acompanhado: a controladora cuida de luz, rega e clima, e o app mostra o que está acontecendo."
+        },
+        "colors": {
+          "primary": {
+            "name": "Vinho",
+            "hex": "#3D0036"
+          },
+          "background": {
+            "name": "Fundo",
+            "hex": "#FFFFFF"
+          },
+          "text": {
+            "name": "Texto",
+            "hex": "#2B1D2A"
+          },
+          "additional": [
+            {
+              "name": "Ameixa",
+              "hex": "#5C0A52"
+            }
+          ],
+          "gradient": null
+        },
+        "brandAsset": {
+          "type": "logo",
+          "src-img": null,
+          "bgColor": "#FFFFFF",
+          "alt": "Marca do projeto Sossego",
+          "title": "Sossego",
+          "monogram": "SS"
+        },
+        "typography": {
+          "primary": {
+            "family": "Geist",
+            "usage": "Títulos e interface",
+            "weights": [
+              400,
+              600,
+              700
+            ]
+          },
+          "sample": {
+            "uppercase": "SOSSEGO",
+            "lowercase": "sossego",
+            "title": "Sossego",
+            "text": "Cultivo acompanhado: a controladora cuida de luz, rega e clima, e o app mostra o que está acontecendo."
+          }
+        },
+        "icons": {
+          "library": "Lucide Icons",
+          "package": "lucide-react",
+          "website": "https://lucide.dev",
+          "items": [
+            "Leaf",
+            "Sun",
+            "Wind",
+            "Bell",
+            "Settings"
+          ]
+        }
+      },
+      "learnings": null,
+      "intro": "Cultivo acompanhado: a controladora cuida de luz, rega e clima, e o app mostra o que está acontecendo.",
+      "challenge": "Reduzir o risco de perder o ciclo por falha de rega, luz ou clima.",
+      "approach": "Trabalhei no app de acompanhamento e na landing page do produto.",
+      "captionOne": null,
+      "captionTwo": null,
+      "websiteNote": null,
+      "testimonial": null,
+      "showcase": {
+        "bento": null,
+        "grid": null,
+        "full": null,
+        "pages": null,
+        "mockups": [
+          {
+            "src": "/projetos/sossego/tela-1.png",
+            "title": "Início do aplicativo"
+          },
+          {
+            "src": "/projetos/sossego/tela-2.png",
+            "title": "Gráficos históricos"
+          },
+          {
+            "src": "/projetos/sossego/tela-3.png",
+            "title": "Catálogo de espécies"
+          },
+          {
+            "src": "/projetos/sossego/tela-4.png",
+            "title": "Landing page"
+          }
+        ],
+        "testimonialImage": null,
+        "avatar": null
+      }
     }
   ]
 }
