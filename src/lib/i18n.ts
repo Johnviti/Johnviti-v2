@@ -98,7 +98,6 @@ export const dictionary = {
   'case.nav.testimonial': { pt: 'Depoimento', en: 'Testimonial' },
   'case.ask.aria': { pt: 'Pergunte sobre este projeto', en: 'Ask about this project' },
   'case.ask.send': { pt: 'Enviar pergunta pelo WhatsApp', en: 'Send question on WhatsApp' },
-  'case.ask.avatarAlt': { pt: 'Foto de John Amorim', en: "Photo of John Amorim" },
 
   /* ----------------------------------------------------------- contato */
   'contact.eyebrow': { pt: 'Contato', en: 'Contact' },

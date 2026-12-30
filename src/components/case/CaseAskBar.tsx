@@ -5,22 +5,25 @@ import { whatsappUrl } from '@/lib/whatsapp';
 
 /**
  * Barra flutuante "pergunte sobre este projeto". O envio abre o WhatsApp em
- * nova aba, com a pergunta preenchida e o nome do projeto. `avatarSrc` é
- * opcional — sem foto, cai nas iniciais "JA".
+ * nova aba, com a pergunta preenchida e o nome do projeto.
+ *
+ * Segue o padrão do botão "Vamos trabalhar juntos" (altura, cores que invertem
+ * com o tema, raio e tipografia). A largura reserva 15rem de cada lado para
+ * ele e para o WhatsApp nunca ficarem por baixo da barra.
  *
  * O placeholder alterna entre algumas sugestões com efeito de máquina de
  * escrever, só enquanto o campo está vazio e sem foco.
  */
 const SUGGESTIONS: Record<'pt' | 'en', string[]> = {
   pt: [
-    'Dúvida sobre o projeto? Pergunte pelo WhatsApp...',
-    'O que quer saber? Respondo pelo WhatsApp...',
-    'Sua pergunta vai direto pro meu WhatsApp...',
+    'Dúvida? Pergunte pelo WhatsApp...',
+    'O que quer saber? Vai pelo WhatsApp...',
+    'Fale comigo pelo WhatsApp...',
   ],
   en: [
-    'Questions about this project? Ask on WhatsApp...',
-    'What do you want to know? I reply on WhatsApp...',
-    'Your question goes straight to my WhatsApp...',
+    'Questions? Ask on WhatsApp...',
+    'Curious? I reply on WhatsApp...',
+    'Talk to me on WhatsApp...',
   ],
 };
 
@@ -78,13 +81,10 @@ function useTypewriter(phrases: string[], enabled: boolean) {
 
 export default function CaseAskBar({
   projectName,
-  avatarSrc,
   className,
 }: {
   /** Nome do projeto citado na mensagem. */
   projectName: string;
-  /** Foto circular à esquerda; sem ela, mostra as iniciais "JA". */
-  avatarSrc?: string;
   className?: string;
 }) {
   const { t, lang } = useI18n();
@@ -108,23 +108,8 @@ export default function CaseAskBar({
     <form
       onSubmit={handleSubmit}
       aria-label={t('case.ask.aria')}
-      className={`pointer-events-auto fixed inset-x-0 bottom-6 z-40 mx-auto hidden w-[min(560px,calc(100%-2rem))] items-center gap-3 rounded-full border border-white/10 bg-black/55 p-2 pl-2.5 shadow-2xl backdrop-blur-xl md:flex md:bottom-8 ${className ?? ''}`}
+      className={`pointer-events-auto fixed inset-x-0 bottom-6 z-40 mx-auto hidden h-10 w-[min(22rem,calc(100vw-30rem))] items-center gap-2 rounded-full bg-ink p-1 pl-4 text-cream shadow-lg md:flex ${className ?? ''}`}
     >
-      {avatarSrc ? (
-        <img
-          src={avatarSrc}
-          alt={t('case.ask.avatarAlt')}
-          className="size-9 shrink-0 rounded-full object-cover"
-        />
-      ) : (
-        <span
-          aria-hidden="true"
-          className="inline-flex size-9 shrink-0 items-center justify-center rounded-full bg-white/10 text-[12px] font-semibold text-white"
-        >
-          JA
-        </span>
-      )}
-
       <input
         type="text"
         value={value}
@@ -132,14 +117,14 @@ export default function CaseAskBar({
         onFocus={() => setFocused(true)}
         onBlur={() => setFocused(false)}
         placeholder={placeholder}
-        className="min-w-0 flex-1 bg-transparent text-[15px] text-white placeholder:text-white/50 focus:outline-none"
+        className="min-w-0 flex-1 bg-transparent text-xs font-medium text-cream placeholder:text-cream/60 outline-none!"
       />
 
       <button
         type="submit"
         aria-label={t('case.ask.send')}
         disabled={!value.trim()}
-        className="inline-flex size-9 shrink-0 items-center justify-center rounded-full bg-white text-black shadow transition-opacity disabled:opacity-30"
+        className="inline-flex size-8 shrink-0 items-center justify-center rounded-full bg-cream text-ink transition-opacity disabled:opacity-40"
       >
         <ArrowUp className="size-4" strokeWidth={2} aria-hidden />
       </button>
