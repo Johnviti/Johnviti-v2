@@ -1,5 +1,6 @@
 import IconTooltip from '@/components/ui/IconTooltip';
 import { useI18n } from '@/lib/i18n';
+import { whatsappUrl } from '@/lib/whatsapp';
 
 /**
  * Botão flutuante do WhatsApp — leva direto à conversa com o John.
@@ -9,9 +10,6 @@ import { useI18n } from '@/lib/i18n';
  * o posicionamento (fixed) quando usado solto; sem ela, encaixa em uma coluna
  * de botões flutuantes existente.
  */
-/** Número no formato internacional (55 + DDD 82 + nº). */
-const WHATSAPP_NUMBER = '5582987199870';
-
 /** Mensagem inicial padrão (usada quando nenhuma é passada). */
 const DEFAULT_MESSAGE =
   'Olá John! Vim pelo seu portfólio e gostaria de conversar sobre um projeto.';
@@ -25,7 +23,7 @@ export default function WhatsAppButton({
   message?: string;
 }) {
   const { t } = useI18n();
-  const href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  const href = whatsappUrl(message);
   return (
     <IconTooltip label={t('nav.whatsapp')} side="top" align="right" className={className}>
       <a

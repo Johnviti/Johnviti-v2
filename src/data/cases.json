@@ -3642,6 +3642,115 @@
         "testimonialImage": null,
         "avatar": null
       }
+    },
+    {
+      "slug": "meu-ponto-certo",
+      "title": "Meu Ponto Certo",
+      "client": null,
+      "category": "Aplicativo para Windows · Controle de ponto",
+      "year": null,
+      "services": null,
+      "industries": [
+        "Recursos humanos"
+      ],
+      "growthStage": "Não informado",
+      "cover": "/projetos/meu-ponto-certo/capa.webp",
+      "visualIdentity": {
+        "secondaryImage": {
+          "src": "/projetos/meu-ponto-certo/tela-1.png",
+          "alt": "Painel do Meu Ponto Certo com jornada, marcações e banco de horas",
+          "caption": "O Meu Ponto Certo permite registrar a jornada de trabalho em casa, mesmo sem internet."
+        },
+        "colors": {
+          "primary": {
+            "name": "Primary",
+            "hex": "#3366FF"
+          },
+          "background": {
+            "name": "Canvas",
+            "hex": "#F4F5FA"
+          },
+          "text": {
+            "name": "Ink",
+            "hex": "#252B40"
+          },
+          "additional": [
+            {
+              "name": "Navy",
+              "hex": "#12172D"
+            },
+            {
+              "name": "Lilac",
+              "hex": "#EBE9FC"
+            },
+            {
+              "name": "Success",
+              "hex": "#2BB58A"
+            }
+          ],
+          "gradient": null
+        },
+        "brandAsset": {
+          "type": "logo",
+          "src": "/projetos/meu-ponto-certo/icone.png",
+          "src-img": null,
+          "bgColor": "#FFFFFF",
+          "alt": "Meu Ponto Certo",
+          "title": "Meu Ponto Certo"
+        },
+        "typography": {
+          "primary": {
+            "family": "Figtree",
+            "usage": "Títulos e interface",
+            "weights": [
+              400,
+              600,
+              700
+            ]
+          },
+          "sample": {
+            "uppercase": "MEU PONTO CERTO",
+            "lowercase": "meu ponto certo",
+            "title": "Meu Ponto Certo",
+            "text": "O Meu Ponto Certo permite registrar a jornada de trabalho em casa, mesmo sem internet."
+          }
+        },
+        "icons": {
+          "library": "Lucide Icons",
+          "package": "lucide-react",
+          "website": "https://lucide.dev",
+          "items": [
+            "Sparkles",
+            "RefreshCw",
+            "LayoutDashboard",
+            "ShieldCheck",
+            "Settings"
+          ]
+        }
+      },
+      "learnings": null,
+      "intro": "O Meu Ponto Certo permite registrar a jornada de trabalho em casa, mesmo sem internet.",
+      "challenge": "Como fechar o mês com o cartão de ponto em dia quando a conexão cai ou alguém esquece de registrar a saída?",
+      "approach": "O aplicativo salva as marcações no computador e as sincroniza quando a conexão volta. Pelo histórico, o colaborador pode pedir um ajuste ao gestor ou ao RH antes de conferir e assinar o cartão mensal.",
+      "captionOne": "Da marcação de ponto à conferência das assinaturas pelo RH. As telas usam dados de demonstração.",
+      "captionTwo": null,
+      "websiteNote": null,
+      "websiteUrl": null,
+      "testimonial": null,
+      "showcase": {
+        "bento": null,
+        "grid": [
+          "/projetos/meu-ponto-certo/tela-1.png",
+          "/projetos/meu-ponto-certo/tela-2.png",
+          "/projetos/meu-ponto-certo/tela-3.png",
+          "/projetos/meu-ponto-certo/tela-4.png"
+        ],
+        "full": null,
+        "pages": null,
+        "mockups": null,
+        "testimonialImage": null,
+        "avatar": null
+      }
     }
   ]
 }

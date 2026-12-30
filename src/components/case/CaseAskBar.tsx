@@ -1,26 +1,26 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { ArrowUp } from 'lucide-react';
 import { useI18n } from '@/lib/i18n';
+import { whatsappUrl } from '@/lib/whatsapp';
 
 /**
- * Barra flutuante "pergunte sobre este projeto" — UI apenas. `onAsk` é o
- * ponto de integração com a API (ainda não existe): quando não for passado,
- * o envio só limpa o campo. `avatarSrc` é opcional — sem foto, cai nas
- * iniciais "JA".
+ * Barra flutuante "pergunte sobre este projeto". O envio abre o WhatsApp em
+ * nova aba, com a pergunta preenchida e o nome do projeto. `avatarSrc` é
+ * opcional — sem foto, cai nas iniciais "JA".
  *
  * O placeholder alterna entre algumas sugestões com efeito de máquina de
  * escrever, só enquanto o campo está vazio e sem foco.
  */
 const SUGGESTIONS: Record<'pt' | 'en', string[]> = {
   pt: [
-    'Você tá com alguma dúvida sobre esse projeto?',
-    'O que você quer saber sobre esse case?',
-    'Pergunte sobre o processo, os resultados...',
+    'Dúvida sobre o projeto? Pergunte pelo WhatsApp...',
+    'O que quer saber? Respondo pelo WhatsApp...',
+    'Sua pergunta vai direto pro meu WhatsApp...',
   ],
   en: [
-    'Got a question about this project?',
-    'What do you want to know about this case?',
-    'Ask about the process, the results...',
+    'Questions about this project? Ask on WhatsApp...',
+    'What do you want to know? I reply on WhatsApp...',
+    'Your question goes straight to my WhatsApp...',
   ],
 };
 
@@ -77,14 +77,14 @@ function useTypewriter(phrases: string[], enabled: boolean) {
 }
 
 export default function CaseAskBar({
+  projectName,
   avatarSrc,
-  onAsk,
   className,
 }: {
+  /** Nome do projeto citado na mensagem. */
+  projectName: string;
   /** Foto circular à esquerda; sem ela, mostra as iniciais "JA". */
   avatarSrc?: string;
-  /** Chamado ao enviar a pergunta — plugar aqui quando a API existir. */
-  onAsk?: (question: string) => void;
   className?: string;
 }) {
   const { t, lang } = useI18n();
@@ -96,7 +96,11 @@ export default function CaseAskBar({
     e.preventDefault();
     const question = value.trim();
     if (!question) return;
-    onAsk?.(question);
+    const message =
+      lang === 'en'
+        ? `About the ${projectName} project: ${question}`
+        : `Sobre o projeto ${projectName}: ${question}`;
+    window.open(whatsappUrl(message), '_blank', 'noopener,noreferrer');
     setValue('');
   };
 

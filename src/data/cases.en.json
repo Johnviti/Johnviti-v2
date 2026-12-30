@@ -707,5 +707,17 @@
     "intro": "Assisted growing: the controller handles light, watering and climate, and the app shows what is going on.",
     "challenge": "Lower the risk of losing a cycle to watering, light or climate failures.",
     "approach": "I worked on the monitoring app and the product landing page."
+  },
+  "meu-ponto-certo": {
+    "title": "Meu Ponto Certo",
+    "category": "Windows app · Time tracking",
+    "industries": [
+      "Human resources"
+    ],
+    "growthStage": "Unspecified",
+    "intro": "Meu Ponto Certo lets people working from home clock in and out, even without an internet connection.",
+    "challenge": "How can employees keep their monthly timesheets accurate if they lose their connection or forget to clock out?",
+    "approach": "The app saves time entries on the computer and syncs them when the connection returns. Employees can request a correction from their manager or HR through their time log before reviewing and signing their monthly timesheet.",
+    "captionOne": "From clocking in to tracking timesheet signatures in HR. The screens show sample data."
   }
 }

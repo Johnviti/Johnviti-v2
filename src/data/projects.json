@@ -184,5 +184,11 @@
     "name": "Sossego",
     "cover": "/projetos/sossego/capa.webp",
     "aspect": 1.778
+  },
+  {
+    "slug": "meu-ponto-certo",
+    "name": "Meu Ponto Certo",
+    "cover": "/projetos/meu-ponto-certo/capa.webp",
+    "aspect": 1.778
   }
 ]

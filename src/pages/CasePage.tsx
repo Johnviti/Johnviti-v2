@@ -274,7 +274,7 @@ const CasePage = ({ slug }: Props) => {
 
   useEffect(() => {
     window.scrollTo(0, 0);
-  }, [study]);
+  }, [slug]);
 
   /* A seta só passa a fazer sentido depois que o visitante terminou o bloco
      Introdução / Desafio / Abordagem. O observer também a esconde novamente
@@ -331,11 +331,11 @@ const CasePage = ({ slug }: Props) => {
       remainingMockups.length ||
       study.testimonial,
   );
-  const narrative: [string, string][] = [
-    [t('case.intro'), study.intro],
-    [t('case.challenge'), study.challenge],
-    [t('case.approach'), study.approach],
-  ];
+  const narrative = [
+    ['case.intro', study.intro],
+    ['case.challenge', study.challenge],
+    ['case.approach', study.approach],
+  ] as const;
   const hasProduct = Boolean(
     show?.grid?.length ||
       show?.pages?.length ||
@@ -437,7 +437,7 @@ const CasePage = ({ slug }: Props) => {
         <GalleryMenu open={menuOpen} onClose={closeMenu} />
 
         <CaseSectionNav items={navItems} />
-        <CaseAskBar />
+        <CaseAskBar projectName={study.title} />
 
         {/* -------------------------------------------------------- Hero */}
         <section id="conteudo" tabIndex={-1} className="pt-20 outline-none">
@@ -518,7 +518,7 @@ const CasePage = ({ slug }: Props) => {
           >
             {narrative.map(([heading, body]) => (
               <motion.div key={heading} variants={item}>
-                <h2 className={SECTION_TITLE}>{heading}</h2>
+                <h2 className={SECTION_TITLE}>{t(heading)}</h2>
                 <p className={`mt-4 max-w-[40ch] ${BODY}`}>{body}</p>
               </motion.div>
             ))}

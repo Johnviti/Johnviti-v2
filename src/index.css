@@ -3,6 +3,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,300..900;1,300..900&family=Literata:ital,opsz,wght@0,7..72,300..700;1,7..72,300..700&display=swap');
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Figtree";
+  src: url("/projetos/meu-ponto-certo/figtree-latin.woff2") format("woff2");
+  font-weight: 300 900;
+  font-display: swap;
+}
+
 @theme {
   --color-cream: #fafaf5;
   --color-cream-soft: #efeee8;
